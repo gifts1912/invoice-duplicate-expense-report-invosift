@@ -1,0 +1,46 @@
+{
+  "name": "invosift-marketplace",
+  "owner": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com"
+  },
+  "plugins": [
+    {
+      "name": "invosift",
+      "source": "./packages/claude-plugin",
+      "description": "Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML from a folder, list number, date and amount, flag duplicate claims, and fill your company's expense Excel template. Parsed locally; no verification.",
+      "version": "0.1.0",
+      "author": {
+        "name": "Zhiyuan Vision",
+        "email": "contact@zhiyuanv.com",
+        "url": "https://zhiyuanv.com"
+      },
+      "license": "SEE LICENSE IN LICENSE.md",
+      "category": "productivity",
+      "homepage": "https://zhiyuanv.com/invosift.html",
+      "repository": "https://github.com/zhiyuanvision-lang/invoice-duplicate-expense-report-invosift",
+      "keywords": [
+        "电子发票查重",
+        "发票查重",
+        "电子发票",
+        "报销表",
+        "重复报销",
+        "发票整理",
+        "发票汇总",
+        "duplicate invoice",
+        "expense report",
+        "invoice",
+        "e-invoice",
+        "fapiao",
+        "ofd",
+        "invoice duplicate",
+        "reimbursement",
+        "excel",
+        "xml invoice",
+        "accounting",
+        "deepseek",
+        "invosift"
+      ]
+    }
+  ]
+}

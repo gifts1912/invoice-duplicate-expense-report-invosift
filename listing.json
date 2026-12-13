@@ -1,0 +1,90 @@
+{
+  "name": "invosift",
+  "displayName": "Duplicate Invoice & Expense Report · InvoSift",
+  "displayNameShort": "Invoice Checker · InvoSift",
+  "displayNameZh": "电子发票查重与报销表 · InvoSift",
+  "displayNameMiniZh": "发票查重·InvoSift",
+  "description": "Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML from a folder, list number, date and amount, flag duplicate claims, and fill your company's expense Excel template. Parsed locally; no verification.",
+  "descriptionZh": "电子发票查重与报销表：批量读取 PDF、OFD、数电票 XML 三种发票，汇总号码、日期、金额，找出重复报销，按公司模板填好报销 Excel，发票整理一步到位；文件在本机解析，不查验真伪。",
+  "capabilities": [
+    "Read PDF, OFD and XML e-invoices and QR code photos from a whole folder at once",
+    "Extract invoice number, date, amount, tax and seller into one table",
+    "Flag duplicates by invoice number, identical files, other formats and past claims",
+    "Fill your company's own expense Excel template through a column mapping",
+    "Files are parsed locally; the model only sees masked text when a field is unreadable"
+  ],
+  "capabilitiesZh": [
+    "一次读取整个文件夹里的 PDF、OFD、XML 电子发票和二维码图片",
+    "发票号码、日期、金额、税额、销售方汇总成一张表",
+    "按发票号码、相同文件、同票多格式和以前报销过的揪出重复报销",
+    "按列映射填进公司自己的报销 Excel 模板",
+    "文件在本机解析；规则读不到的字段才把打码后的票面文字交给模型"
+  ],
+  "keywords": [
+    "电子发票查重",
+    "发票查重",
+    "电子发票",
+    "报销表",
+    "重复报销",
+    "发票整理",
+    "发票汇总",
+    "duplicate invoice",
+    "expense report",
+    "invoice",
+    "e-invoice",
+    "fapiao",
+    "ofd",
+    "invoice duplicate",
+    "reimbursement",
+    "excel",
+    "xml invoice",
+    "accounting",
+    "deepseek",
+    "mcp",
+    "invosift",
+    "发票",
+    "报销",
+    "报销单",
+    "数电票",
+    "OFD",
+    "发票转Excel",
+    "发票识别"
+  ],
+  "coreTerms": [
+    "invoice"
+  ],
+  "githubTopics": [
+    "invoice",
+    "e-invoice",
+    "fapiao",
+    "ofd",
+    "expense",
+    "reimbursement",
+    "accounting",
+    "excel",
+    "xlsx",
+    "duplicate-detection",
+    "pdf",
+    "finance",
+    "productivity",
+    "dsh-plugin",
+    "deepseek",
+    "mcp",
+    "mcp-server",
+    "ai-agent",
+    "claude-code",
+    "cursor"
+  ],
+  "author": {
+    "name": "Zhiyuan Vision",
+    "email": "contact@zhiyuanv.com",
+    "url": "https://zhiyuanv.com"
+  },
+  "homepage": "https://zhiyuanv.com/invosift.html",
+  "repository": "https://github.com/zhiyuanvision-lang/invoice-duplicate-expense-report-invosift",
+  "packageNames": {
+    "harness": "dsh-invoice-duplicate-expense-report-invosift",
+    "mcp": "invoice-duplicate-expense-report-invosift-mcp"
+  },
+  "category": "productivity"
+}

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+  <defs>
+    <linearGradient id="invosiftBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+    <linearGradient id="invosiftCard" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFFFFF"/>
+      <stop offset="100%" stop-color="#E2E8F0"/>
+    </linearGradient>
+  </defs>
+  <rect x="8" y="8" width="240" height="240" rx="56" fill="url(#invosiftBg)"/>
+  <rect x="9.5" y="9.5" width="237" height="237" rx="54.5" fill="none" stroke="rgba(255,255,255,0.24)" stroke-width="3"/>
+  <path d="M84 44 h104 v150 l-13 -9 -13 9 -13 -9 -13 9 -13 -9 -13 9 -13 -9 -13 9z" fill="#FDE68A" opacity="0.65"/>
+  <path d="M64 58 h104 v150 l-13 -9 -13 9 -13 -9 -13 9 -13 -9 -13 9 -13 -9 -13 9z" fill="url(#invosiftCard)"/>
+  <rect x="80" y="78" width="72" height="7" rx="3.5" fill="#94A3B8"/>
+  <rect x="80" y="96" width="72" height="7" rx="3.5" fill="#94A3B8"/>
+  <rect x="80" y="114" width="72" height="7" rx="3.5" fill="#94A3B8"/>
+  <rect x="80" y="132" width="43" height="7" rx="3.5" fill="#94A3B8"/>
+  <circle cx="166" cy="168" r="28" fill="none" stroke="#FFFFFF" stroke-width="9"/>
+  <circle cx="166" cy="168" r="28" fill="none" stroke="#B45309" stroke-width="5"/>
+  <path d="M186 188 l20 20" stroke="#FFFFFF" stroke-width="12" stroke-linecap="round"/>
+  <text x="153" y="177" font-family="Arial, sans-serif" font-size="26" font-weight="800" fill="#B45309">2</text>
+</svg>
