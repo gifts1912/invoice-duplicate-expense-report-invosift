@@ -48,7 +48,7 @@ Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD 
 | `fill_expense_template` | 填写模板，另存，回读核对；可登记台账 |
 | `export_invoice_summary` | 导出汇总表和重复与异常清单 |
 
-**本机页面**：`invosift serve`，在浏览器里选文件或文件夹、看查重结果、选模板、核对列映射、下载填好的 Excel。地址带 `?demo=1` 或点“一键示例”可以用随包的虚构示例试一遍。DeepSeek Harness 里在右侧栏打开。
+**本机页面**：`invosift serve`，在浏览器里选文件或文件夹、看查重结果、选模板、核对列映射、下载填好的 Excel。地址带 `?demo=1` 或点“一键示例”可以用随包的虚构示例试一遍。这份内置示例不开通 Pro（不登录也行）就能看到完整的查重结果和模板表头；读自己的发票、填表和导出汇总需要 Pro。DeepSeek Harness 里在右侧栏打开。
 
 **命令行**：
 

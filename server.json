@@ -1,28 +1,25 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
-  "name": "io.github.zhiyuanvision-lang/invosift-invoice",
+  "name": "com.zhiyuanv/invosift",
   "title": "Duplicate Invoice & Expense Report · InvoSift",
   "description": "Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML from a.",
-  "version": "0.1.0",
+  "version": "0.1.2",
   "websiteUrl": "https://zhiyuanv.com/invosift.html",
   "icons": [
     {
-      "src": "https://raw.githubusercontent.com/zhiyuanvision-lang/invoice-duplicate-expense-report-invosift/main/assets/icon.png",
-      "mimeType": "image/png",
-      "sizes": [
-        "512x512"
-      ]
+      "src": "https://www.zhiyuanv.com/assets/icons/invosift.svg",
+      "mimeType": "image/svg+xml"
     }
   ],
   "repository": {
-    "url": "https://github.com/zhiyuanvision-lang/invoice-duplicate-expense-report-invosift",
-    "source": "github"
+    "url": "https://gitlab.com/zhiyuanv/InvoSift",
+    "source": "gitlab"
   },
   "packages": [
     {
       "registryType": "npm",
       "identifier": "invoice-duplicate-expense-report-invosift-mcp",
-      "version": "0.1.0",
+      "version": "0.1.2",
       "transport": {
         "type": "stdio"
       },
