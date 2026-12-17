@@ -1,0 +1,77 @@
+{
+  "name": "dsh-invoice-duplicate-expense-report-invosift",
+  "version": "0.1.4",
+  "description": "Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML from a folder, list number, date and amount, flag duplicate claims, and fill your company's expense Excel template. Parsed locally; no verification.",
+  "homepage": "https://zhiyuanv.com/invosift.html",
+  "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
+  "license": "MIT",
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "dsh-plugin",
+    "dsh-bundle",
+    "电子发票查重",
+    "发票查重",
+    "电子发票",
+    "报销表",
+    "重复报销",
+    "发票整理",
+    "发票汇总",
+    "duplicate invoice",
+    "expense report",
+    "invoice",
+    "e-invoice",
+    "fapiao",
+    "ofd",
+    "invoice duplicate",
+    "reimbursement",
+    "excel",
+    "xml invoice",
+    "accounting",
+    "deepseek",
+    "mcp",
+    "invosift",
+    "发票",
+    "报销",
+    "报销单",
+    "数电票",
+    "OFD",
+    "发票转Excel",
+    "发票识别"
+  ],
+  "type": "module",
+  "engines": {
+    "dsh": ">=0.2.0-0 <1.0.0"
+  },
+  "exports": {
+    ".": "./host.js",
+    "./client": "./client.js",
+    "./package.json": "./package.json",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./locale/*.json": "./locale/*.json"
+  },
+  "files": [
+    "host.js",
+    "client.js",
+    "bin",
+    "web",
+    "locale/*.json",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md",
+    "THIRD_PARTY_NOTICES.txt"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web",
+      "inject": [
+        "@deepseek-ai/dsh-client-ui-renderer",
+        "@deepseek-ai/dsh-client-ui-sidebar-documentpreview",
+        "@deepseek-ai/dsh-client-ui-sidebar-right"
+      ]
+    }
+  }
+}
