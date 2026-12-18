@@ -2,8 +2,8 @@
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   "name": "com.zhiyuanv/invosift",
   "title": "Duplicate Invoice & Expense Report · InvoSift",
-  "description": "Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML from a.",
-  "version": "0.1.4",
+  "description": "Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML.",
+  "version": "0.1.5",
   "websiteUrl": "https://zhiyuanv.com/invosift.html",
   "icons": [
     {
@@ -19,7 +19,7 @@
     {
       "registryType": "npm",
       "identifier": "invoice-duplicate-expense-report-invosift-mcp",
-      "version": "0.1.4",
+      "version": "0.1.5",
       "transport": {
         "type": "stdio"
       },

@@ -6,6 +6,7 @@
   "displayNameMiniZh": "发票查重·InvoSift",
   "description": "Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML from a folder, list number, date and amount, flag duplicate claims, and fill your company's expense Excel template. Parsed locally; no verification.",
   "descriptionZh": "电子发票查重与报销表：批量读取 PDF、OFD、数电票 XML 三种发票，汇总号码、日期、金额，找出重复报销，按公司模板填好报销 Excel，发票整理一步到位；文件在本机解析，不查验真伪。",
+  "githubDescription": "Duplicate invoice check & expense report plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness 电子发票查重与报销表插件：read Chinese e-invoices in PDF, OFD and XML, flag duplicate claims, fill your company's Excel expense template. Parsed locally.",
   "capabilities": [
     "Read PDF, OFD and XML e-invoices and QR code photos from a whole folder at once",
     "Extract invoice number, date, amount, tax and seller into one table",
