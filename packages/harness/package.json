@@ -1,8 +1,13 @@
 {
   "name": "dsh-invoice-duplicate-expense-report-invosift",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML from a folder, list number, date and amount, flag duplicate claims, and fill your company's expense Excel template. Parsed locally; no verification.",
   "homepage": "https://zhiyuanv.com/invosift.html",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/gifts1912/invoice-duplicate-expense-report-invosift.git",
+    "directory": "packages/harness"
+  },
   "author": "Zhiyuan Vision (北京智元视界科技有限公司)",
   "license": "MIT",
   "keywords": [
