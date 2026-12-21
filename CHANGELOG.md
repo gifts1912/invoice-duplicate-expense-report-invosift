@@ -2,24 +2,33 @@
 
 ## Unreleased
 
+## 0.1.10 (2026-12-21)
+
+- On a slow or dead network the page no longer waits for the account answer: its buttons work at once, instead of after up to 8 seconds.
+- PDF invoices: many more are read completely. Seller, buyer, amounts and items are now found by their position on the page, so labels printed letter by letter, names wrapped onto a second line and older layouts with the seller at the bottom work; PDFs that rely on the standard Chinese fonts no longer come out empty.
+- Rail e-tickets and air itineraries are read, including the XML format the finance ministry defines for them.
+- QR codes: photos that are tilted, blurred or small are read more often and about nine times faster; Shenzhen blockchain invoices are recognised.
+- New checks: the amount in words against the amount in figures, and a warning when one PDF holds several invoices. Trip sheets, contracts and other files that are not invoices are left out with a reason instead of being listed as unread invoices.
+- Expense template: a half-filled form is continued after its last row, and invoices already in it are not entered again. When the blank rows run out, rows are added above the total row and the total formula is extended, instead of stopping with an error.
+- Expense template: totals and other formulas that depend on the filled rows, including those on other sheets, are saved with their new values, so previews, phones and LibreOffice show the right amount instead of the template's old one. A total typed in as a plain number is left alone and pointed out.
+- Expense template: columns such as machine number, buyer tax ID, amount in words and bank account are no longer mapped to the wrong field.
+- Panel: the reason an invoice needs review is written out, invoice numbers can be copied with a click, invoices are readable in a narrow panel, the file pickers work from the keyboard, a template with several sheets lets you choose one, and the English panel is fully in English.
+
 ## 0.1.9 (2026-12-21)
 
 - Recommendations: the panel offers other Yunfan tools at the same three moments as every Yunfan plugin: right after a task finishes, after a result has been on screen for a few seconds, and in the account panel's "More tools" list. One card at a time, dismissable with one click, never while you are typing or while a problem needs your attention.
 - The card's slot now docks to the bottom of the window so a counted recommendation was really on screen.
-
 
 ## 0.1.8 (2026-12-21)
 
 - VS Code: the card payment page opens beside the panel instead of over it, so paying no longer hides the panel (with two or more editor groups open it takes a tab as before).
 - Narrow panels: the refund confirmation and error messages are no longer cut off.
 
-
 ## 0.1.7 (2026-12-20)
 
 - Buying by card (outside mainland China): the card form starts loading as soon as the Pro window or the account panel appears, comes back into the panel by itself when it was slow to load, and is drawn dark in a dark panel.
 - VS Code: the card payment page opens in the editor's own browser tab (VS Code 1.109 or later) instead of sending you to the system browser.
 - An account that already has Pro is no longer handed an unpaid order.
-
 
 ## 0.1.6 (2026-12-19)
 

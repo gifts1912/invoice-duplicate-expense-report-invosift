@@ -4,21 +4,21 @@
   "displayNameShort": "Invoice Checker · InvoSift",
   "displayNameZh": "电子发票查重与报销表 · InvoSift",
   "displayNameMiniZh": "发票查重·InvoSift",
-  "description": "Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML from a folder, list number, date and amount, flag duplicate claims, and fill your company's expense Excel template. Parsed locally; no verification.",
-  "descriptionZh": "电子发票查重与报销表：批量读取 PDF、OFD、数电票 XML 三种发票，汇总号码、日期、金额，找出重复报销，按公司模板填好报销 Excel，发票整理一步到位；文件在本机解析，不查验真伪。",
+  "description": "Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML and rail e-tickets from a folder, list number, date and amount, flag duplicate claims, and fill your company's expense Excel template. Parsed locally; no verification.",
+  "descriptionZh": "电子发票查重与报销表：批量读取 PDF、OFD、数电票 XML 和铁路电子客票，找出重复报销，生成发票汇总表，按公司模板填好报销单 Excel；文件在本机解析，不查验真伪。",
   "githubDescription": "Duplicate invoice check & expense report plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness 电子发票查重与报销表插件：read Chinese e-invoices in PDF, OFD and XML, flag duplicate claims, fill your company's Excel expense template. Parsed locally.",
   "capabilities": [
-    "Read PDF, OFD and XML e-invoices and QR code photos from a whole folder at once",
+    "Read PDF, OFD and XML e-invoices, rail e-tickets and QR code photos from a whole folder at once",
     "Extract invoice number, date, amount, tax and seller into one table",
     "Flag duplicates by invoice number, identical files, other formats and past claims",
-    "Fill your company's own expense Excel template through a column mapping",
+    "Fill your company's own expense Excel template through a column mapping, adding rows when the blank ones run out",
     "Files are parsed locally; the model only sees masked text when a field is unreadable"
   ],
   "capabilitiesZh": [
-    "一次读取整个文件夹里的 PDF、OFD、XML 电子发票和二维码图片",
+    "一次读取整个文件夹里的 PDF、OFD、XML 电子发票、铁路电子客票和二维码图片",
     "发票号码、日期、金额、税额、销售方汇总成一张表",
     "按发票号码、相同文件、同票多格式和以前报销过的揪出重复报销",
-    "按列映射填进公司自己的报销 Excel 模板",
+    "按列映射填进公司自己的报销 Excel 模板，空行不够时自动加行",
     "文件在本机解析；规则读不到的字段才把打码后的票面文字交给模型"
   ],
   "keywords": [
