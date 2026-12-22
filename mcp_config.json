@@ -4,7 +4,7 @@
       "command": "npx",
       "args": [
         "-y",
-        "invoice-duplicate-expense-report-invosift-mcp@0.1.13",
+        "invoice-duplicate-expense-report-invosift-mcp@0.1.14",
         "mcp"
       ]
     }
