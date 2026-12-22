@@ -2,6 +2,12 @@
 
 ## Unreleased
 
+## 0.1.11 (2026-12-22)
+
+- Free without counting uses: reading and the duplicate check are unlimited, and batches of up to 5 invoices (after removing duplicates) can be filled into a template and exported for free. Pro fills and exports batches of any size; without it the scan and the column mapping of a larger batch are kept.
+- The upgrade window says what is free and what the step needs.
+- The payment window can switch between WeChat Pay and a bank card.
+
 ## 0.1.10 (2026-12-21)
 
 - On a slow or dead network the page no longer waits for the account answer: its buttons work at once, instead of after up to 8 seconds.
