@@ -9,3 +9,5 @@ Check Chinese e-invoices for duplicate claims and fill your company's expense Ex
 - Does not verify whether invoices are genuine
 
 Homepage: https://zhiyuanv.com/invosift.html
+
+To open it without a file, click “+” in the right sidebar and pick the **InvoSift** card.

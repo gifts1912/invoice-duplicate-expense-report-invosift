@@ -9,3 +9,5 @@
 - 不做发票真伪查验
 
 官网：https://zhiyuanv.com/invosift.html
+
+点右侧栏的“+”，再点 **InvoSift** 卡片，不用先打开文件就能进来。
