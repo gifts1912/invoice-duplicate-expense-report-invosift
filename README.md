@@ -2,6 +2,8 @@
 
 Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML from a folder, list number, date and amount, flag duplicate claims, and fill your company's expense Excel template. Parsed locally; no verification.
 
+![InvoSift Live UI Demo](https://www.zhiyuanv.com/gifs/demo-invosift-en.gif)
+
 ## Features
 
 - Read PDF, OFD and XML e-invoices and QR code photos from a whole folder at once
@@ -156,3 +158,6 @@ Free and paid DeepSeek Harness / VS Code / Cursor / Claude Code plugins from the
 
 </details>
 <!-- related-plugins:end -->
+
+
+![发票查重·InvoSift 真实界面演示](https://www.zhiyuanv.com/gifs/demo-invosift-zh.gif)
