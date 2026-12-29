@@ -4,9 +4,9 @@
   "displayNameShort": "Invoice Checker · InvoSift",
   "displayNameZh": "电子发票查重与报销表 · InvoSift",
   "displayNameMiniZh": "发票查重·InvoSift",
-  "description": "Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML and rail e-tickets from a folder, list number, date and amount, flag duplicate claims, and fill your company's expense Excel template. Parsed locally; no verification.",
-  "descriptionZh": "电子发票查重与报销表：批量读取 PDF、OFD、数电票 XML 和铁路电子客票，找出重复报销，生成发票汇总表，按公司模板填好报销单 Excel；文件在本机解析，不查验真伪。",
-  "githubDescription": "Duplicate invoice check & expense report plugin for DeepSeek Harness, VS Code, Cursor & Claude Code. DeepSeek Harness 电子发票查重与报销表插件：read Chinese e-invoices in PDF, OFD and XML, flag duplicate claims, fill your company's Excel expense template. Parsed locally.",
+  "description": "Duplicate invoice check and reimbursement expense report: batch-parse Chinese fapiao e-invoices (PDF, OFD, XML) and rail tickets, flag duplicate claims, and export accounting Excel sheets locally without verification.",
+  "descriptionZh": "电子发票查重与报销表：批量做发票识别与发票整理，读取PDF、OFD、数电票XML和火车票查重复报销，一键发票转Excel汇总表并按公司模板填好报销单；本机解析不查真伪。",
+  "githubDescription": "Duplicate Invoice & Expense Report · InvoSift for DeepSeek Harness, Cursor & Claude Code. 电子发票查重与报销表：批量做发票识别与发票整理，读取PDF、OFD、数电票XML和火车票查重复报销，一键发票转Excel汇总表并按公司模板填好报销单；本机解析不查真伪。",
   "capabilities": [
     "Read PDF, OFD and XML e-invoices, rail e-tickets and QR code photos from a whole folder at once",
     "Extract invoice number, date, amount, tax and seller into one table",
