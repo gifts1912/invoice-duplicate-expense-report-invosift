@@ -9,7 +9,7 @@
       "name": "invosift",
       "source": "./packages/claude-plugin",
       "description": "Duplicate invoice check and expense report: read Chinese e-invoices in PDF, OFD and XML from a folder, list number, date and amount, flag duplicate claims, and fill your company's expense Excel template. Parsed locally; no verification.",
-      "version": "0.1.27",
+      "version": "0.1.28",
       "author": {
         "name": "Zhiyuan Vision",
         "email": "contact@zhiyuanv.com",
@@ -43,5 +43,5 @@
       ]
     }
   ],
-  "version": "0.1.27"
+  "version": "0.1.28"
 }
